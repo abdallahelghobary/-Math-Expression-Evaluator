@@ -1,0 +1,42 @@
+G:\c# file\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.exe
+G:\c# file\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.deps.json
+G:\c# file\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.runtimeconfig.json
+G:\c# file\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.dll
+G:\c# file\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.pdb
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.GeneratedMSBuildEditorConfig.editorconfig
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.AssemblyInfoInputs.cache
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.AssemblyInfo.cs
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.csproj.CoreCompileInputs.cache
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.dll
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\refint\Simple Math Expresstion Evaluator AG.dll
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.pdb
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.genruntimeconfig.cache
+G:\c# file\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\ref\Simple Math Expresstion Evaluator AG.dll
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.exe
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.deps.json
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.runtimeconfig.json
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.dll
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.pdb
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.AssemblyInfoInputs.cache
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.AssemblyInfo.cs
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.csproj.CoreCompileInputs.cache
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.dll
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\refint\Simple Math Expresstion Evaluator AG.dll
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.pdb
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.genruntimeconfig.cache
+E:\Projects C#@\Simple Math Expresstion Evaluator AG\obj\Debug\net8.0\ref\Simple Math Expresstion Evaluator AG.dll
+D:\Simple Math Expresstion Evaluator AG1\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.exe
+D:\Simple Math Expresstion Evaluator AG1\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.deps.json
+D:\Simple Math Expresstion Evaluator AG1\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.runtimeconfig.json
+D:\Simple Math Expresstion Evaluator AG1\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.dll
+D:\Simple Math Expresstion Evaluator AG1\bin\Debug\net8.0\Simple Math Expresstion Evaluator AG.pdb
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.GeneratedMSBuildEditorConfig.editorconfig
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.AssemblyInfoInputs.cache
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.AssemblyInfo.cs
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.csproj.CoreCompileInputs.cache
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.dll
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\refint\Simple Math Expresstion Evaluator AG.dll
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.pdb
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\Simple Math Expresstion Evaluator AG.genruntimeconfig.cache
+D:\Simple Math Expresstion Evaluator AG1\obj\Debug\net8.0\ref\Simple Math Expresstion Evaluator AG.dll

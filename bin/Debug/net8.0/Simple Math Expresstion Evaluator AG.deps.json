@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Simple Math Expresstion Evaluator AG/1.0.0": {
+        "runtime": {
+          "Simple Math Expresstion Evaluator AG.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Simple Math Expresstion Evaluator AG/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
