@@ -48,6 +48,14 @@ namespace Simple_Math_Expresstion_Evaluator_AG
                     continue;
                 }
                 var expr = ExpressionParser.Parse(input);
+                 if (string.IsNullOrWhiteSpace(input))
+                {
+                    Console.ForegroundColor = ConsoleColor.Red;
+                    Console.WriteLine(" Please enter a valid math expression.");
+                    Console.ForegroundColor = ConsoleColor.White;
+                    continue;
+                }
+                
                 Console.WriteLine($"Left Side = {expr.LeftSideOperand} , Operation = {expr.Operation} , Right Side = {expr.RightSideOperand}");
                 Console.WriteLine($"{input} = {EvaluateExpression(expr)}");
 
